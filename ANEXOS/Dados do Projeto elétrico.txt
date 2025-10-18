@@ -1,0 +1,24 @@
+Pessoal, seguem os principais dados de projeto para que possam 
+realizar o projeto elétrico de instalação residencial (projeto final
+ da disciplina).
+
+Cargas específicas:
+
+- 2 chuveiros elétricos;
+
+- 3 condicionadores de ar; 
+
+Obs: Tanto o chuveiro como os condicionadores de ar devem ser
+adotados a partir de manual de fabricante.
+
+Obs: O dimensionamento da potência do condicionador de ar pode ser 
+realizado a partir de manual do equipamento.
+
+
+Obs: Icco = 2,25 kA (corrente de curto circuito)
+     T = 35 graus (Sobral/ CE)
+
+Obs: Imprimir planta em A2
+
+
+
